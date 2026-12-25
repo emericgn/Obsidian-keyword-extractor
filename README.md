@@ -16,3 +16,7 @@ Remove the time spent by the user to tag and create connections manually between
 
 Example of linked notes in a graph view in Obsidian. This script creates the link automatically based on the note's content
 ![image](https://user-images.githubusercontent.com/81629213/225636257-76c594d2-ab75-4fe1-846e-c8a470a939b3.png)
+
+## Dependencies
+Python dependencies are listed in `requirements.txt` and kept up to date automatically via [Dependabot](.github/dependabot.yml).
+
